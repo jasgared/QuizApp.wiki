@@ -17,5 +17,8 @@ The application is built in VSCode. One can run the application from VScode by o
 2. Install LiveServer, and run it after opening the project.
 3. The application will be up and running on browser.
 
+![a working gif](https://github.com/jasgared/QuizApp/blob/master/images/quickqui)
+![QuickQuiz page](https://github.com/jasgared/QuizApp/blob/master/images/quiz.png)
+
 ## Credits:
 The project is an implementation of Udemy Course by James Quick([Build a Quiz App with HTML, CSS, and JavaScript](https://www.udemy.com/build-a-quiz-app-with-html-css-and-javascript/))
