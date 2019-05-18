@@ -1,4 +1,4 @@
-# Welcome to the QuizApp wiki!
+# Welcome to the QUickQUiz wiki!
 
 ## QuizApp:
 The application fetches for questions from an online database OpenTrivia Database([opentdb.com](https://www.opentdb.com)) and quizzes the user.
