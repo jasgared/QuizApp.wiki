@@ -1,6 +1,6 @@
-# Welcome to the QUickQUiz wiki!
+# Welcome to the QUikQUiz wiki!
 
-## QUickQUiz:
+## QUikQUiz:
 The application fetches for questions from an online database OpenTrivia Database([opentdb.com](https://www.opentdb.com)) and quizzes the user.
 
 This application is built on fundamentals HTML, CSS, JS using advanced features from both CSS and ES6.
